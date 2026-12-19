@@ -1,0 +1,20 @@
+{
+  "name": "guigui-motion",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "龟龟动效 · 可编辑的中文动效工程",
+  "scripts": {
+    "dev": "remotion studio src/index.jsx",
+    "list": "remotion compositions src/index.jsx",
+    "still": "remotion still src/index.jsx TradeInk out/preview.png --frame=60",
+    "render": "remotion render src/index.jsx TradeInk out/trade.mp4",
+    "test": "node --test tests/compositions.test.cjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550"
+  }
+}
